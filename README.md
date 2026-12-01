@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Aneesh%20Kumar%20Yadav&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Software%20Developer&descAlignY=58&descSize=20" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Aneesh+from+Indore%2C+India;B.Tech+AI%2FML+%7C+Building+Intelligent+Systems;Turning+Data+into+Real-World+Predictions;Open+to+AI%2FML+Internships+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Aneesh+from+Indore%2C+India;B.Tech+AI%2FML+%7C+Building+Intelligent+Systems;Turning+Data+into+Real-World+Projects;Open+to+AI%2FML+Internships+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 </br></br>
 
@@ -14,6 +14,11 @@
 <a href="mailto:aneeshky.dev@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="42" alt="Email"/></a>
 
 </div>
+
+---
+
+## About Me
+I'm Aneesh Kumar Yadav, an AI/ML Engineering Student from Indore, India, and I'm looking for an AI/ML internship. I mainly build machine learning models in Python with Scikit-learn, working on regression and text classification problems, and I turn them into working web apps. I use Flask to serve models as APIs, and React and Node.js for the frontend and backend. I store data in databases like SQLite and MongoDB. I learn by building projects end to end, from collecting and cleaning data to training a model and deploying it.
 
 ---
 
